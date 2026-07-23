@@ -1,9 +1,0 @@
-RAILWAY DEPLOYMENT (NO JSON CONFIG)
-
-This project intentionally contains no railway.json file.
-Railway should detect Python and read the one-line Procfile:
-
-web: uvicorn app.main:app --host 0.0.0.0 --port $PORT
-
-Upload the folder structure with GitHub Desktop or git so app/ and static/ remain folders.
-Do not flatten the files through GitHub's browser uploader.
