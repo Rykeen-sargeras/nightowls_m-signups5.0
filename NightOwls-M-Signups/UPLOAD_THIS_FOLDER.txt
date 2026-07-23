@@ -1,0 +1,11 @@
+UPLOAD THE CONTENTS OF THIS FOLDER TO THE ROOT OF YOUR GITHUB REPOSITORY.
+
+Required structure:
+app/
+static/
+tests/
+Procfile
+requirements.txt
+runtime.txt
+
+There is no railway.json or railpack.json in this package.
